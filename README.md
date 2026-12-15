@@ -9,7 +9,7 @@ a grounded, source-cited brief a rep opens right before the call.**
 > news items, and every knowledge-base case study are made up. No confidential,
 > proprietary, or customer data from anywhere is used.
 
-> **Why there's one commit:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
+> **Why the commit history is short:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
 This document is the technical spec. Every section opens with a plain-English
 **In short** line; the technical detail follows. The same spec is viewable in the
