@@ -11,6 +11,9 @@ a grounded, source-cited brief a rep opens right before the call.**
 
 > **Why the commit history is short:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
+![The brief: TL;DR card with citation chips and confidence tags on every claim](docs/screenshots/brief.png)
+*The brief: a TL;DR card, then sections a rep skims in one pass. Every claim carries a citation chip (`SF-OPP`, `GONG-19`) and a confidence tag.*
+
 This document is the technical spec. Every section opens with a plain-English
 **In short** line; the technical detail follows. The same spec is viewable in the
 app under **Architecture**, and as a print-to-PDF page at **/docs/spec**; the
@@ -48,6 +51,9 @@ is flagged as unknown rather than guessed. The prototype prepares one fictional
 discovery call end-to-end and *designs* all five sources — two (Salesforce, Gong)
 plus the knowledge base are mocked deeply.
 
+![Today: the day's meetings, with the 10:00 brief ready](docs/screenshots/today.png)
+*Today: the 10:00 discovery call already has a precomputed brief; later meetings generate theirs at T-60 minutes.*
+
 ## 2 · Assumptions
 
 **In short:** all data is fictional; a production version assumes read access to
@@ -69,6 +75,9 @@ bold-first-sentence pattern so it skims in one pass. Each section carries a
 "replaces" note — *Last conversation* replaces re-listening to the intro call
 (~12 min); *Why now* replaces searching the web (~5 min) — and the header totals
 it: ~45 minutes of prep, designed to read in ~5.
+
+![Per-section time badges, Replaces notes, the 5:00 reading meter, Landmines and What we don't know](docs/screenshots/brief-unknowns.png)
+*The sticky rail tracks reading time against 5:00. Each section shows its time badge and the manual step it replaces. The brief ends with landmines and the honest unknowns.*
 
 ## 4 · Architecture
 
@@ -168,6 +177,9 @@ the transcript (confirmed / refuted / never surfaced) and checks which suggested
 questions were actually asked. Dev harness → CI gate → post-call scorecard: the
 same rules, three moments. A named-but-unbuilt next step is an LLM-judge
 faithfulness check, run on samples in production.
+
+![Post-Call Scorecard: predicted pains graded against the Gong transcript](docs/screenshots/scorecard.png)
+*The Post-Call Scorecard grades the previous brief's predictions against the call transcript, with the quote that confirmed each one.*
 
 ## 9 · Path to production
 
